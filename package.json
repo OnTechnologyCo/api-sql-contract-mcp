@@ -1,0 +1,29 @@
+{
+  "name": "@ontechnologyco/api-sql-contract-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "100% offline, zero-dependency MCP Server for Claude & Cursor auditing SQL migrations, OpenAPI 3.x specs, GraphQL schemas, JSON Schema, and API breaking-change diffs.",
+  "bin": {
+    "api-sql-contract-mcp": "./src/server.js"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test_mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "sql",
+    "openapi",
+    "graphql",
+    "json-schema",
+    "api-contract",
+    "breaking-changes",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
